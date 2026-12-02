@@ -75,16 +75,16 @@ dependencies = [
 # precisionai/magnidata/test_dependency_pins.py fails when a copy disagrees.
 ml = [
     "torch==2.14.1",
-    "torchvision==0.29.1",
+    "torchvision==0.29.2",
     "timm==1.0.31",
-    "pyiqa==0.1.16",
+    "pyiqa==0.1.17",
     "tqdm>=4.66",
 ]
 # Reference trainer (precisionai.magnidata.training.train) and the trainer worker — versions
 # match the `ml` extra. Not a dependency of the API image.
 training = [
     "torch==2.14.1",
-    "torchvision==0.29.1",
+    "torchvision==0.29.2",
     "mlflow-skinny==3.18.0",
 ]
 # The MCP server (precisionai/magnidata/mcp_server) ships as its own distribution, magnidata-mcp, built from
@@ -106,7 +106,7 @@ dev = [
     "pre-commit>=3.7",
     # Pinned to the rev in .pre-commit-config.yaml — a different ruff version
     # reports a different rule set, so an unpinned local run would disagree with CI.
-    "ruff==0.17.5",
+    "ruff==0.17.6",
     # CI pins pyright through constraints.txt.
     "pyright>=1.1",
     "genbadge[coverage]>=1.1",
